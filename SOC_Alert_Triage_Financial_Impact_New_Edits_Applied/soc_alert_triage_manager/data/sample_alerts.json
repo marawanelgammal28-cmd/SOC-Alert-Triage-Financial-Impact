@@ -1,0 +1,224 @@
+{
+  "alerts": [
+    {
+      "alert_id": "ALT-DEMO-001",
+      "timestamp": "2026-12-11T10:15:00+00:00",
+      "source": "Endpoint Detection",
+      "username": "m.salim",
+      "host": "WS-OPS-045",
+      "source_ip": "10.20.4.45",
+      "event_type": "Suspicious PowerShell command",
+      "description": "A workstation launched an encoded PowerShell command outside the approved maintenance window.",
+      "severity_hint": "Critical"
+    },
+    {
+      "alert_id": "ALT-DEMO-002",
+      "timestamp": "2026-12-11T10:27:00+00:00",
+      "source": "Identity Monitoring",
+      "username": "s.hassan",
+      "host": "VPN-GW-01",
+      "source_ip": "198.51.100.44",
+      "event_type": "Repeated authentication failures",
+      "description": "Multiple failed sign-ins were followed by a successful login for the same account.",
+      "severity_hint": "High"
+    },
+    {
+      "alert_id": "ALT-DEMO-003",
+      "timestamp": "2026-12-11T11:05:00+00:00",
+      "source": "Email Security Gateway",
+      "username": "a.nabil",
+      "host": "MAIL-USER-012",
+      "source_ip": "10.20.10.12",
+      "event_type": "Blocked phishing URL",
+      "description": "The secure web gateway blocked a URL reported in a simulated phishing message.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-004",
+      "timestamp": "2026-12-11T12:32:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "WS-FIN-018",
+      "source_ip": "10.20.4.18",
+      "event_type": "Endpoint",
+      "description": "Encoded PowerShell command launched by an office process.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-005",
+      "timestamp": "2026-12-11T12:15:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "VPN-GW-01",
+      "source_ip": "198.51.100.24",
+      "event_type": "Authentication",
+      "description": "Repeated authentication failures for a privileged account.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-006",
+      "timestamp": "2026-12-11T11:58:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "SCAN-SRV-01",
+      "source_ip": "10.20.8.12",
+      "event_type": "Network",
+      "description": "Approved internal scanner generated a port sweep alert.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-007",
+      "timestamp": "2026-12-11T11:41:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "FS-HR-02",
+      "source_ip": "10.20.6.31",
+      "event_type": "Data Loss",
+      "description": "Large outbound transfer outside the department baseline.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-008",
+      "timestamp": "2026-12-11T11:24:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "SRV-APP-02",
+      "source_ip": "10.20.2.44",
+      "event_type": "Identity",
+      "description": "A new account was added to the local administrators group.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-009",
+      "timestamp": "2026-12-11T11:07:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "WS-OPS-022",
+      "source_ip": "10.20.4.22",
+      "event_type": "Endpoint",
+      "description": "Endpoint security signatures updated successfully.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-010",
+      "timestamp": "2026-12-11T10:50:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "WS-ENG-019",
+      "source_ip": "10.20.7.19",
+      "event_type": "Network",
+      "description": "High entropy DNS queries to a rare external domain.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-011",
+      "timestamp": "2026-12-11T10:33:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "CLOUD-IAM",
+      "source_ip": "192.0.2.126",
+      "event_type": "Cloud",
+      "description": "Cloud administrator login from an uncommon geographic region.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-012",
+      "timestamp": "2026-12-11T10:16:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "WEB-PORTAL-01",
+      "source_ip": "203.0.113.44",
+      "event_type": "Web",
+      "description": "Request parameters matched a SQL injection detection rule.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-013",
+      "timestamp": "2026-12-11T09:59:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "WS-IT-075",
+      "source_ip": "10.20.5.75",
+      "event_type": "Endpoint",
+      "description": "A scheduled task was created outside the approved change window.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-014",
+      "timestamp": "2026-12-11T09:42:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "MAIL-GW-01",
+      "source_ip": "10.20.10.8",
+      "event_type": "Email",
+      "description": "An attachment was blocked by the mail security gateway.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-015",
+      "timestamp": "2026-12-11T09:25:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "FW-EDGE-01",
+      "source_ip": "10.20.1.6",
+      "event_type": "Network",
+      "description": "A production firewall rule was modified.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-016",
+      "timestamp": "2026-12-11T09:08:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "VPN-GW-01",
+      "source_ip": "198.51.100.81",
+      "event_type": "Authentication",
+      "description": "Several MFA prompts were generated for one user in a short period.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-017",
+      "timestamp": "2026-12-11T08:51:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "IDENTITY-01",
+      "source_ip": "10.20.0.17",
+      "event_type": "Identity",
+      "description": "An application received broad mailbox permissions.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-018",
+      "timestamp": "2026-12-11T08:34:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "DEPLOY-SRV",
+      "source_ip": "10.20.2.10",
+      "event_type": "Endpoint",
+      "description": "IT deployment activity matched the approved maintenance record.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-019",
+      "timestamp": "2026-12-11T08:17:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "DB-PROD-01",
+      "source_ip": "10.20.3.28",
+      "event_type": "Database",
+      "description": "A service account queried a sensitive database after hours.",
+      "severity_hint": "Medium"
+    },
+    {
+      "alert_id": "ALT-DEMO-020",
+      "timestamp": "2026-12-11T08:00:15+00:00",
+      "source": "Synthetic SIEM",
+      "username": "",
+      "host": "WS-ACCT-066",
+      "source_ip": "10.20.4.66",
+      "event_type": "Endpoint",
+      "description": "A process modified a high number of files in a short interval.",
+      "severity_hint": "Medium"
+    }
+  ]
+}
